@@ -99,7 +99,7 @@
                 "open_issues": 12,
                 "owner": "oxford-cs-deepnlp-2017",
                 "repo": "lectures",
-                "stars": 15848,
+                "stars": 15845,
                 "topics": [
                   "deep-learning",
                   "machine-learning",
@@ -126,7 +126,7 @@
                 "open_issues": 10,
                 "owner": "yandexdataschool",
                 "repo": "nlp_course",
-                "stars": 10808,
+                "stars": 10809,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:19.207Z"
@@ -173,7 +173,7 @@
                 "open_issues": 2,
                 "owner": "aws-samples",
                 "repo": "aws-machine-learning-university-accelerated-nlp",
-                "stars": 2436,
+                "stars": 2435,
                 "topics": [
                   "deep-learning",
                   "gluon",
@@ -236,7 +236,7 @@
                 "open_issues": 2,
                 "owner": "jacobeisenstein",
                 "repo": "gt-nlp-class",
-                "stars": 5086,
+                "stars": 5085,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:19.207Z"
@@ -300,11 +300,11 @@
                 "id": 1999522,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T20:16:33Z",
-                "open_issues": 89,
+                "last_commit": "2026-11-29T17:06:37Z",
+                "open_issues": 90,
                 "owner": "spencermountain",
                 "repo": "compromise",
-                "stars": 12175,
+                "stars": 12174,
                 "topics": [
                   "named-entity-recognition",
                   "nlp",
@@ -326,10 +326,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-10-26T07:31:15Z",
-                "open_issues": 89,
+                "open_issues": 90,
                 "owner": "NaturalNode",
                 "repo": "natural",
-                "stars": 10883,
+                "stars": 10884,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:19.207Z"
@@ -350,7 +350,7 @@
                 "open_issues": 115,
                 "owner": "axa-group",
                 "repo": "nlp.js",
-                "stars": 6583,
+                "stars": 6584,
                 "topics": [
                   "bot",
                   "bots",
@@ -522,11 +522,11 @@
                 "id": 155220641,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T16:53:19Z",
-                "open_issues": 1207,
+                "last_commit": "2026-11-29T17:02:57Z",
+                "open_issues": 1238,
                 "owner": "huggingface",
                 "repo": "transformers",
-                "stars": 169315,
+                "stars": 169375,
                 "topics": [
                   "audio",
                   "deep-learning",
@@ -594,7 +594,7 @@
                 "open_issues": 278,
                 "owner": "explosion",
                 "repo": "spaCy",
-                "stars": 34095,
+                "stars": 34098,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -633,7 +633,7 @@
                 "open_issues": 1351,
                 "owner": "facebookresearch",
                 "repo": "fairseq",
-                "stars": 32206,
+                "stars": 32209,
                 "topics": [
                   "artificial-intelligence",
                   "python",
@@ -655,10 +655,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T16:04:18Z",
-                "open_issues": 192,
+                "open_issues": 196,
                 "owner": "deepset-ai",
                 "repo": "haystack",
-                "stars": 27125,
+                "stars": 27131,
                 "topics": [
                   "agent-framework",
                   "agentic-ai",
@@ -697,10 +697,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T14:34:17Z",
-                "open_issues": 1751,
+                "open_issues": 1805,
                 "owner": "huggingface",
                 "repo": "datasets",
-                "stars": 22193,
+                "stars": 22198,
                 "topics": [
                   "ai",
                   "arrow",
@@ -736,10 +736,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T13:57:22Z",
-                "open_issues": 1332,
+                "open_issues": 1339,
                 "owner": "huggingface",
                 "repo": "sentence-transformers",
-                "stars": 19314,
+                "stars": 19315,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:19.207Z"
@@ -814,11 +814,11 @@
                 "id": 219035799,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T10:14:20Z",
-                "open_issues": 206,
+                "last_commit": "2026-11-29T14:14:23Z",
+                "open_issues": 207,
                 "owner": "huggingface",
                 "repo": "tokenizers",
-                "stars": 11328,
+                "stars": 11340,
                 "topics": [
                   "bert",
                   "gpt",
@@ -873,10 +873,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T00:49:53Z",
-                "open_issues": 103,
+                "open_issues": 104,
                 "owner": "stanfordnlp",
                 "repo": "stanza",
-                "stars": 7925,
+                "stars": 7926,
                 "topics": [
                   "artificial-intelligence",
                   "corenlp",
@@ -1079,7 +1079,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-16T20:56:13Z",
-                "open_issues": 376,
+                "open_issues": 382,
                 "owner": "huggingface",
                 "repo": "evaluate",
                 "stars": 2498,
@@ -1141,7 +1141,7 @@
                 "open_issues": 23,
                 "owner": "JasonKessler",
                 "repo": "scattertext",
-                "stars": 2350,
+                "stars": 2351,
                 "topics": [
                   "computational-social-science",
                   "d3",
@@ -1183,7 +1183,7 @@
                 "open_issues": 23,
                 "owner": "PetrochukM",
                 "repo": "PyTorch-NLP",
-                "stars": 2219,
+                "stars": 2218,
                 "topics": [
                   "data-loader",
                   "dataset",
@@ -1317,7 +1317,7 @@
                 "open_issues": 67,
                 "owner": "Unbabel",
                 "repo": "COMET",
-                "stars": 793,
+                "stars": 792,
                 "topics": [
                   "artificial-intelligence",
                   "evaluation-metrics",
@@ -1437,7 +1437,7 @@
                 "open_issues": 9,
                 "owner": "PacificAI",
                 "repo": "langtest",
-                "stars": 559,
+                "stars": 560,
                 "topics": [
                   "ai-safety",
                   "ai-testing",
@@ -1788,7 +1788,7 @@
                 "open_issues": 5,
                 "owner": "zouharvi",
                 "repo": "pearmut",
-                "stars": 35,
+                "stars": 34,
                 "topics": [
                   "annotation",
                   "evaluation",
@@ -2290,7 +2290,7 @@
                 "open_issues": 13,
                 "owner": "pemistahl",
                 "repo": "lingua",
-                "stars": 831,
+                "stars": 832,
                 "topics": [
                   "android-library",
                   "java-library",
@@ -2355,11 +2355,11 @@
                 "id": 104670986,
                 "language": "Scala",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T17:03:41Z",
+                "last_commit": "2026-11-29T09:06:32Z",
                 "open_issues": 22,
                 "owner": "JohnSnowLabs",
                 "repo": "spark-nlp",
-                "stars": 4160,
+                "stars": 4159,
                 "topics": [
                   "bert",
                   "entity-extraction",
@@ -2523,7 +2523,7 @@
                 "open_issues": 9,
                 "owner": "juliasilge",
                 "repo": "tidytext",
-                "stars": 1207,
+                "stars": 1208,
                 "topics": [
                   "natural-language-processing",
                   "r",
@@ -2550,7 +2550,7 @@
                 "open_issues": 28,
                 "owner": "dselivanov",
                 "repo": "text2vec",
-                "stars": 877,
+                "stars": 878,
                 "topics": [
                   "glove",
                   "latent-dirichlet-allocation",
@@ -2856,7 +2856,7 @@
                 "open_issues": 20,
                 "owner": "jdkato",
                 "repo": "prose",
-                "stars": 3096,
+                "stars": 3097,
                 "topics": [
                   "natural-language-processing",
                   "nlp",
@@ -3373,7 +3373,7 @@
                 "open_issues": 991,
                 "owner": "HumanSignal",
                 "repo": "label-studio",
-                "stars": 28781,
+                "stars": 28784,
                 "topics": [
                   "annotation",
                   "annotation-tool",
@@ -3415,7 +3415,7 @@
                 "open_issues": 402,
                 "owner": "doccano",
                 "repo": "doccano",
-                "stars": 10817,
+                "stars": 10821,
                 "topics": [
                   "annotation-tool",
                   "data-labeling",
@@ -3484,8 +3484,8 @@
                 "id": 258270256,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-23T18:10:53Z",
-                "open_issues": 8,
+                "last_commit": "2026-11-29T03:25:43Z",
+                "open_issues": 1,
                 "owner": "davidjurgens",
                 "repo": "potato",
                 "stars": 450,
@@ -3638,7 +3638,7 @@
                 "open_issues": 8,
                 "owner": "google",
                 "repo": "sentencepiece",
-                "stars": 12186,
+                "stars": 12188,
                 "topics": [
                   "natural-language-processing",
                   "neural-machine-translation",
@@ -3663,7 +3663,7 @@
                 "open_issues": 8,
                 "owner": "google",
                 "repo": "sentencepiece",
-                "stars": 12186,
+                "stars": 12188,
                 "topics": [
                   "natural-language-processing",
                   "neural-machine-translation",
@@ -3684,11 +3684,11 @@
                 "id": 219035799,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T10:14:20Z",
-                "open_issues": 206,
+                "last_commit": "2026-11-29T14:14:23Z",
+                "open_issues": 207,
                 "owner": "huggingface",
                 "repo": "tokenizers",
-                "stars": 11328,
+                "stars": 11340,
                 "topics": [
                   "bert",
                   "gpt",
@@ -3714,10 +3714,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T00:49:53Z",
-                "open_issues": 103,
+                "open_issues": 104,
                 "owner": "stanfordnlp",
                 "repo": "stanza",
-                "stars": 7925,
+                "stars": 7926,
                 "topics": [
                   "artificial-intelligence",
                   "corenlp",
@@ -3800,10 +3800,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T00:49:53Z",
-                "open_issues": 103,
+                "open_issues": 104,
                 "owner": "stanfordnlp",
                 "repo": "stanza",
-                "stars": 7925,
+                "stars": 7926,
                 "topics": [
                   "artificial-intelligence",
                   "corenlp",
@@ -3996,10 +3996,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-17T20:25:01Z",
-                "open_issues": 169,
+                "open_issues": 170,
                 "owner": "huggingface",
                 "repo": "setfit",
-                "stars": 2873,
+                "stars": 2874,
                 "topics": [
                   "few-shot-learning",
                   "nlp",
@@ -4094,7 +4094,7 @@
                 "open_issues": 483,
                 "owner": "MaartenGr",
                 "repo": "BERTopic",
-                "stars": 7982,
+                "stars": 7983,
                 "topics": [
                   "bert",
                   "ldavis",
@@ -4227,7 +4227,7 @@
                 "open_issues": 1351,
                 "owner": "facebookresearch",
                 "repo": "fairseq",
-                "stars": 32206,
+                "stars": 32209,
                 "topics": [
                   "artificial-intelligence",
                   "python",
@@ -4278,7 +4278,7 @@
                 "open_issues": 48,
                 "owner": "Tiiiger",
                 "repo": "bert_score",
-                "stars": 1923,
+                "stars": 1922,
                 "topics": [
                   "machine-learning",
                   "natural-language-processing"
@@ -4323,7 +4323,7 @@
                 "open_issues": 67,
                 "owner": "Unbabel",
                 "repo": "COMET",
-                "stars": 793,
+                "stars": 792,
                 "topics": [
                   "artificial-intelligence",
                   "evaluation-metrics",
@@ -4428,7 +4428,7 @@
                 "open_issues": 63,
                 "owner": "fastino-ai",
                 "repo": "GLiNER2",
-                "stars": 2511,
+                "stars": 2512,
                 "topics": []
               },
               "first_seen": "2026-10-13T16:24:50.018Z"
@@ -4522,10 +4522,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-27T09:50:16Z",
-                "open_issues": 943,
+                "open_issues": 946,
                 "owner": "FlagOpen",
                 "repo": "FlagEmbedding",
-                "stars": 12364,
+                "stars": 12368,
                 "topics": [
                   "embeddings",
                   "information-retrieval",
@@ -4557,10 +4557,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-08-31T17:19:19Z",
-                "open_issues": 189,
+                "open_issues": 190,
                 "owner": "openai",
                 "repo": "whisper",
-                "stars": 113640,
+                "stars": 113732,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:19.207Z"
@@ -4581,7 +4581,7 @@
                 "open_issues": 3,
                 "owner": "coqui-ai",
                 "repo": "TTS",
-                "stars": 46289,
+                "stars": 46288,
                 "topics": [
                   "deep-learning",
                   "glow-tts",
@@ -4618,11 +4618,11 @@
                 "id": 569959091,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T11:18:37Z",
-                "open_issues": 66,
+                "last_commit": "2026-11-28T23:08:28Z",
+                "open_issues": 72,
                 "owner": "modelscope",
                 "repo": "FunASR",
-                "stars": 21158,
+                "stars": 21164,
                 "topics": [
                   "asr",
                   "audio",
@@ -4664,7 +4664,7 @@
                 "open_issues": 257,
                 "owner": "facebookresearch",
                 "repo": "seamless_communication",
-                "stars": 11911,
+                "stars": 11912,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:19.207Z"
@@ -4696,7 +4696,7 @@
             "open_issues": 12,
             "owner": "niderhoff",
             "repo": "nlp-datasets",
-            "stars": 6012,
+            "stars": 6011,
             "topics": []
           },
           "first_seen": "2026-08-28T20:21:19.207Z"
@@ -4764,11 +4764,11 @@
             "id": 1437131455,
             "language": "HTML",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T17:13:19Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-29T16:45:54Z",
+            "open_issues": 9,
             "owner": "lexifina",
             "repo": "global-law",
-            "stars": 2331,
+            "stars": 2339,
             "topics": [
               "git",
               "law",
@@ -5015,8 +5015,8 @@
                 "id": 478037973,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T13:31:10Z",
-                "open_issues": 355,
+                "last_commit": "2026-11-28T19:02:56Z",
+                "open_issues": 357,
                 "owner": "embeddings-benchmark",
                 "repo": "mteb",
                 "stars": 3524,
@@ -5060,7 +5060,7 @@
                 "open_issues": 88,
                 "owner": "beir-cellar",
                 "repo": "beir",
-                "stars": 2337,
+                "stars": 2338,
                 "topics": [
                   "benchmark",
                   "bert",
@@ -5140,10 +5140,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-04T14:34:40Z",
-                "open_issues": 1420,
+                "open_issues": 1425,
                 "owner": "EleutherAI",
                 "repo": "lm-evaluation-harness",
-                "stars": 14550,
+                "stars": 14557,
                 "topics": [
                   "evaluation-framework",
                   "language-model",
@@ -5168,7 +5168,7 @@
                 "open_issues": 106,
                 "owner": "google",
                 "repo": "BIG-bench",
-                "stars": 3243,
+                "stars": 3242,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:19.207Z"
@@ -5215,7 +5215,7 @@
                 "open_issues": 29,
                 "owner": "gkamradt",
                 "repo": "needle-in-a-haystack",
-                "stars": 2415,
+                "stars": 2414,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:19.207Z"
@@ -5266,10 +5266,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-14T03:06:20Z",
-                "open_issues": 608,
+                "open_issues": 611,
                 "owner": "vibrantlabsai",
                 "repo": "ragas",
-                "stars": 16447,
+                "stars": 16470,
                 "topics": [
                   "evaluation",
                   "llm",
@@ -5294,7 +5294,7 @@
                 "open_issues": 22,
                 "owner": "sylinrl",
                 "repo": "TruthfulQA",
-                "stars": 960,
+                "stars": 959,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:19.207Z"
@@ -5315,7 +5315,7 @@
                 "open_issues": 5,
                 "owner": "potsawee",
                 "repo": "selfcheckgpt",
-                "stars": 636,
+                "stars": 635,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:19.207Z"
@@ -5336,7 +5336,7 @@
                 "open_issues": 23,
                 "owner": "shmsw25",
                 "repo": "FActScore",
-                "stars": 465,
+                "stars": 464,
                 "topics": [
                   "emnlp2023",
                   "evaluation",
@@ -5367,10 +5367,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-27T09:50:16Z",
-                "open_issues": 943,
+                "open_issues": 946,
                 "owner": "FlagOpen",
                 "repo": "FlagEmbedding",
-                "stars": 12364,
+                "stars": 12368,
                 "topics": [
                   "embeddings",
                   "information-retrieval",
@@ -5395,10 +5395,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-17T20:25:01Z",
-                "open_issues": 169,
+                "open_issues": 170,
                 "owner": "huggingface",
                 "repo": "setfit",
-                "stars": 2873,
+                "stars": 2874,
                 "topics": [
                   "few-shot-learning",
                   "nlp",
@@ -5440,11 +5440,11 @@
                 "id": 612354784,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T17:07:08Z",
-                "open_issues": 2669,
+                "last_commit": "2026-11-29T16:50:01Z",
+                "open_issues": 2705,
                 "owner": "ggml-org",
                 "repo": "llama.cpp",
-                "stars": 136480,
+                "stars": 136603,
                 "topics": [
                   "ggml"
                 ]
@@ -5463,11 +5463,11 @@
                 "id": 599547518,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T15:11:39Z",
-                "open_issues": 11274,
+                "last_commit": "2026-11-29T14:02:39Z",
+                "open_issues": 11356,
                 "owner": "vllm-project",
                 "repo": "vllm",
-                "stars": 97756,
+                "stars": 97821,
                 "topics": [
                   "amd",
                   "blackwell",
@@ -5505,11 +5505,11 @@
                 "id": 740303686,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T15:55:46Z",
-                "open_issues": 7524,
+                "last_commit": "2026-11-29T16:58:58Z",
+                "open_issues": 7529,
                 "owner": "sgl-project",
                 "repo": "sglang",
-                "stars": 39161,
+                "stars": 39178,
                 "topics": [
                   "attention",
                   "blackwell",
@@ -5549,7 +5549,7 @@
                 "open_issues": 324,
                 "owner": "huggingface",
                 "repo": "text-generation-inference",
-                "stars": 10873,
+                "stars": 10874,
                 "topics": [
                   "bloom",
                   "deep-learning",
@@ -5577,10 +5577,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T03:20:55Z",
-                "open_issues": 126,
+                "open_issues": 127,
                 "owner": "huggingface",
                 "repo": "peft",
-                "stars": 21925,
+                "stars": 21932,
                 "topics": [
                   "adapter",
                   "diffusion",
@@ -5616,10 +5616,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T09:34:37Z",
-                "open_issues": 276,
+                "open_issues": 279,
                 "owner": "huggingface",
                 "repo": "trl",
-                "stars": 19852,
+                "stars": 19860,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:19.207Z"
@@ -5811,7 +5811,7 @@
                 "open_issues": 36,
                 "owner": "CAMeL-Lab",
                 "repo": "camel_tools",
-                "stars": 593,
+                "stars": 595,
                 "topics": [
                   "arabic",
                   "arabic-dialects",
@@ -6093,7 +6093,7 @@
                 "open_issues": 11,
                 "owner": "hankcs",
                 "repo": "HanLP",
-                "stars": 36541,
+                "stars": 36544,
                 "topics": [
                   "dependency-parser",
                   "hanlp",
@@ -6123,7 +6123,7 @@
                 "open_issues": 707,
                 "owner": "fxsjy",
                 "repo": "jieba",
-                "stars": 35259,
+                "stars": 35258,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:19.207Z"
@@ -6191,7 +6191,7 @@
                 "open_issues": 43,
                 "owner": "FudanNLP",
                 "repo": "fnlp",
-                "stars": 2678,
+                "stars": 2677,
                 "topics": [
                   "fnlp",
                   "fudannlp",
@@ -6221,10 +6221,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2025-08-28T03:24:37Z",
-                "open_issues": 349,
+                "open_issues": 351,
                 "owner": "deepseek-ai",
                 "repo": "DeepSeek-V3",
-                "stars": 104930,
+                "stars": 104943,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:19.207Z"
@@ -6245,7 +6245,7 @@
                 "open_issues": 75,
                 "owner": "QwenLM",
                 "repo": "Qwen3",
-                "stars": 27774,
+                "stars": 27778,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:19.207Z"
@@ -6342,7 +6342,7 @@
                 "open_issues": 282,
                 "owner": "baichuan-inc",
                 "repo": "Baichuan2",
-                "stars": 4070,
+                "stars": 4069,
                 "topics": [
                   "artificial-intelligence",
                   "benchmark",
@@ -6412,7 +6412,7 @@
                 "open_issues": 56,
                 "owner": "fighting41love",
                 "repo": "funNLP",
-                "stars": 84811,
+                "stars": 84824,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:19.207Z"
@@ -6884,7 +6884,7 @@
                 "open_issues": 39,
                 "owner": "goru001",
                 "repo": "inltk",
-                "stars": 838,
+                "stars": 837,
                 "topics": [
                   "data-augmentation",
                   "deep-learning",
@@ -7837,7 +7837,7 @@
                 "open_issues": 12,
                 "owner": "hooshvare",
                 "repo": "parsbert",
-                "stars": 435,
+                "stars": 436,
                 "topics": [
                   "bert",
                   "downstream-tasks",
@@ -7976,8 +7976,8 @@
                 "id": 509836312,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-06-25T19:34:04Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-28T21:02:33Z",
+                "open_issues": 0,
                 "owner": "ajdavidl",
                 "repo": "Portuguese-NLP",
                 "stars": 374,
@@ -8515,7 +8515,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-02-19T10:59:54Z",
-                "open_issues": 7,
+                "open_issues": 8,
                 "owner": "osyvokon",
                 "repo": "awesome-ukrainian-nlp",
                 "stars": 240,
@@ -8698,11 +8698,11 @@
                 "id": 1085043404,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T06:21:33Z",
+                "last_commit": "2026-11-29T14:29:53Z",
                 "open_issues": 22,
                 "owner": "pnnbao97",
                 "repo": "VieNeu-TTS",
-                "stars": 3645,
+                "stars": 3655,
                 "topics": [
                   "deep-learning",
                   "on-device-ml",
@@ -8732,7 +8732,7 @@
                 "open_issues": 61,
                 "owner": "undertheseanlp",
                 "repo": "underthesea",
-                "stars": 1821,
+                "stars": 1822,
                 "topics": [
                   "agentic-ai",
                   "agents",
@@ -8954,7 +8954,7 @@
                 "open_issues": 0,
                 "owner": "VinAIResearch",
                 "repo": "BARTpho",
-                "stars": 104,
+                "stars": 103,
                 "topics": [
                   "bart",
                   "bartpho",
@@ -9145,10 +9145,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2025-07-31T02:38:24Z",
-            "open_issues": 516,
+            "open_issues": 518,
             "owner": "Hannibal046",
             "repo": "Awesome-LLM",
-            "stars": 27526,
+            "stars": 27523,
             "topics": []
           },
           "first_seen": "2026-08-28T20:21:19.207Z"
@@ -9166,7 +9166,7 @@
             "language": null,
             "license": null,
             "last_commit": "2024-11-21T14:45:11Z",
-            "open_issues": 50,
+            "open_issues": 51,
             "owner": "visenger",
             "repo": "awesome-mlops",
             "stars": 14311,
@@ -9197,10 +9197,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-20T12:16:34Z",
-            "open_issues": 1447,
+            "open_issues": 1448,
             "owner": "steven2358",
             "repo": "awesome-generative-ai",
-            "stars": 12870,
+            "stars": 12874,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -9226,11 +9226,11 @@
             "id": 599716050,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T15:21:28Z",
-            "open_issues": 150,
+            "last_commit": "2026-11-29T15:23:32Z",
+            "open_issues": 151,
             "owner": "promptslab",
             "repo": "Awesome-Prompt-Engineering",
-            "stars": 6459,
+            "stars": 6460,
             "topics": [
               "chatgpt",
               "chatgpt-api",
@@ -9287,7 +9287,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:10:19.186Z",
+    "last_updated": "2026-11-29T17:09:04.786Z",
     "original_repository_info": {
       "archived": false,
       "description": ":book: A curated list of resources dedicated to Natural Language Processing (NLP)",
@@ -9296,10 +9296,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-20T23:32:14Z",
-      "open_issues": 3,
+      "open_issues": 4,
       "owner": "keon",
       "repo": "awesome-nlp",
-      "stars": 19187,
+      "stars": 19192,
       "topics": [
         "awesome",
         "awesome-list",
